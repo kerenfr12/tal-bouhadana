@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tal-bouhadana.vercel.app/sitemap.xml
