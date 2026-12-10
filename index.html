@@ -1416,6 +1416,94 @@
             header .container { flex-wrap: wrap; gap: 0.5rem; }
             nav ul { flex-wrap: wrap; gap: 0.75rem; }
         }
+
+        /* ===== Clean refresh: more air, shorter lines, calmer cards ===== */
+        body { font-size: 17px; line-height: 1.8; }
+        .container { max-width: 1120px; padding: 0 1.5rem; }
+        header .container { padding-top: 1.1rem; padding-bottom: 1.1rem; }
+        nav ul { gap: 1.75rem; }
+        nav a { font-weight: 500; }
+        section { padding: clamp(56px, 8vw, 104px) 0; }
+        section + section { border-top: 1px solid #e7e1d8; }
+        h2 { font-size: clamp(1.75rem, 3vw, 2.3rem); line-height: 1.25; margin: 0 0 clamp(1.75rem, 3vw, 2.75rem); text-wrap: balance; }
+        h3 { line-height: 1.35; margin: 0 0 1rem; }
+        p { margin: 0 0 1.1rem; }
+        .card, .service-card, .service-details, .hero-container { border-radius: 16px; box-shadow: 0 1px 2px rgba(60,50,40,.05), 0 8px 24px rgba(60,50,40,.06); border: 1px solid #ece6dd; }
+        .card { padding: clamp(1.5rem, 4vw, 3rem); margin-bottom: 0; }
+        .highlight-box { border-radius: 14px; padding: 1.75rem; border: none; }
+        ul { padding-right: 1.25rem; }
+        li { margin-bottom: 0.5rem; }
+
+        /* hero */
+        .hero-section { padding: clamp(40px, 6vw, 80px) 0; border-top: none; }
+        .hero-container { padding: clamp(1.75rem, 4vw, 3.5rem); align-items: center; gap: 1rem; }
+        .hero-text h1 { font-size: clamp(2.2rem, 4.5vw, 3.2rem); margin-bottom: 0.75rem; }
+        .h1-sub { font-size: clamp(1.15rem, 2vw, 1.4rem); margin-top: 0.6rem; }
+        .hero-cred { color: #5a5046; margin-bottom: 1.5rem; }
+        .highlight-box .btn-wa { white-space: nowrap; padding: 0.65rem 1.1rem; font-size: 0.95rem; }
+        .chips { list-style: none; padding: 0; margin: 0 0 1.75rem; display: flex; flex-wrap: wrap; gap: 0.6rem; }
+        .chip { margin: 0; display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.4rem 0.95rem; border-radius: 999px; background: #f4efe7; color: var(--text-dark); font-size: 0.95rem; line-height: 1.4; }
+        .chip-isl { background: var(--earth-green); color: #fff; font-weight: 600; }
+        .chip .i-hand { width: 1.15rem; height: 1.15rem; }
+        .hero-cta { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+        .btn { padding: 0.7rem 1.6rem; line-height: 1.4; }
+        .btn-ghost { background: transparent; color: var(--earth-green); border: 1.5px solid var(--earth-green); }
+        .btn-ghost:hover { background: #eef3ee; }
+
+        /* sign language band */
+        .isl-band { background: #eef3ee; }
+        .isl-inner { display: flex; gap: clamp(1.5rem, 4vw, 3rem); align-items: flex-start; max-width: 860px; margin: 0 auto; }
+        .isl-icon { flex: none; width: 88px; height: 88px; border-radius: 50%; background: #fff; color: var(--earth-green); display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 18px rgba(68,112,74,.15); }
+        .isl-icon .i-hand { width: 46px; height: 46px; }
+        .isl-text h2 { text-align: right; margin-bottom: 1rem; }
+        .isl-text p { font-size: 1.1rem; max-width: 60ch; }
+        .isl-text .btn { margin-top: 0.75rem; }
+
+        /* readable text blocks */
+        .about-p { max-width: 64ch; font-size: 1.05rem; line-height: 1.9; margin-bottom: 1.4rem; }
+        .flex-row.gap-8 { gap: clamp(2rem, 5vw, 4rem); }
+        .quote { background: transparent; border-right: 4px solid var(--light-earth-green); border-radius: 0; padding: 0.5rem 1.5rem 0.5rem 0; margin: 2.5rem 0 0; font-size: 1.1rem; }
+        .quote::before { display: none; }
+        .quote-author { text-align: right; font-style: normal; }
+
+        /* tick lists for scanning */
+        ul.ticks { list-style: none; padding: 0; }
+        ul.ticks li { position: relative; padding-right: 1.6rem; margin-bottom: 0.7rem; }
+        ul.ticks li::before { content: ""; position: absolute; right: 0; top: 0.62em; width: 0.6rem; height: 0.6rem; border-radius: 50%; background: var(--light-earth-green); }
+
+        /* services */
+        .grid { gap: clamp(1.25rem, 3vw, 2rem); }
+        .service-card { padding: 2.25rem 1.75rem; gap: 0.25rem; }
+        .service-card p.text-center { color: #5a5046; }
+        .card-tag { display: inline-flex; align-self: center; align-items: center; gap: 0.35rem; margin: -0.25rem 0 0.9rem !important; padding: 0.2rem 0.75rem; border-radius: 999px; background: #eef3ee; color: var(--earth-green); font-size: 0.85rem; font-weight: 600; flex-grow: 0 !important; }
+        .card-tag .i-hand { width: 1rem; height: 1rem; }
+        .service-details { padding: clamp(1.75rem, 4vw, 3rem); }
+
+        /* group facts */
+        .facts { margin: 0.5rem 0 0; display: grid; gap: 0; }
+        .facts > div { display: grid; grid-template-columns: 8.5rem 1fr; gap: 1rem; padding: 0.7rem 0; border-bottom: 1px solid rgba(74,66,56,.12); }
+        .facts > div:last-child { border-bottom: none; }
+        .facts dt { font-weight: 600; color: var(--earth-green); }
+        .facts dd { margin: 0; }
+
+        /* contact form */
+        input, textarea { margin-bottom: 1.1rem; padding: 0.85rem 1rem; background: #fcfbf9; }
+        label { margin-bottom: 0.4rem; }
+        .space-y-4 > * + * { margin-top: 0.25rem; }
+        footer { padding: 2.5rem 0 1.5rem; }
+
+        @media (max-width: 767px) {
+            .container { padding: 0 1.1rem; }
+            section { padding: 48px 0; }
+            .hero-section { padding: 24px 0 40px; }
+            .chips { justify-content: center; }
+            .hero-cta { justify-content: center; }
+            .isl-inner { flex-direction: column; align-items: center; text-align: center; }
+            .isl-text h2 { text-align: center; }
+            .isl-text ul.ticks { display: inline-block; text-align: right; }
+            .facts > div { grid-template-columns: 7rem 1fr; }
+            nav ul { gap: 0.9rem; }
+        }
     </style>
 </head>
 <body>
@@ -1427,6 +1515,7 @@
             <nav aria-label="ניווט ראשי">
                 <ul>
                     <li><a href="#about">אודות</a></li>
+                    <li><a href="#isl">שפת הסימנים</a></li>
                     <li><a href="#services">שירותים</a></li>
                     <li><a href="#group">קבוצת הורים</a></li>
                     <li><a href="#contact">יצירת קשר</a></li>
@@ -1448,7 +1537,34 @@
                 
                 <div class="hero-text">
                     <h1>טל בוהדנה<span class="h1-sub">טיפול רגשי והדרכת הורים</span></h1>
-                    <p class="mb-4">עובדת סוציאלית קלינית (M.S.W), מטפלת רגשית, מדריכת הורים ומנחת קבוצות</p>
+                    <p class="hero-cred">עובדת סוציאלית קלינית (M.S.W), מטפלת רגשית, מדריכת הורים ומנחת קבוצות</p>
+                    <ul class="chips" aria-label="בקצרה">
+                        <li class="chip chip-isl"><svg class="i-hand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 11V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2"/><path d="M14 10V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v2"/><path d="M10 10.5V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></svg><span>טיפול בעברית ובשפת הסימנים הישראלית</span></li>
+                        <li class="chip">קליניקה בחולון או בזום</li>
+                        <li class="chip">ילדים, מבוגרים והורים</li>
+                    </ul>
+                    <div class="hero-cta">
+                        <a href="https://wa.me/972526240499?text=%D7%94%D7%99%D7%99%20%D7%98%D7%9C%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%AA%D7%90%D7%9D%20%D7%A9%D7%99%D7%97%D7%AA%20%D7%94%D7%99%D7%9B%D7%A8%D7%95%D7%AA" class="btn btn-wa" target="_blank" rel="noopener noreferrer"><svg class="wa-btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><use href="#wa-icon"/></svg><span>שליחת הודעה בוואטסאפ</span><span class="sr-only"> (נפתח בחלון חדש)</span></a>
+                        <a href="#services" class="btn btn-ghost">השירותים שלי</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sign language section -->
+    <section id="isl" class="isl-band">
+        <div class="container">
+            <div class="isl-inner">
+                <div class="isl-icon"><svg class="i-hand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 11V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2"/><path d="M14 10V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v2"/><path d="M10 10.5V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></svg></div>
+                <div class="isl-text">
+                    <h2>טיפול בשפת הסימנים הישראלית</h2>
+                    <p>לחירשים וכבדי שמיעה, הטיפול ניתן ישירות בשפת הסימנים הישראלית (ISL), מתוך הבנה עמוקה של השפה, התרבות והצרכים הייחודיים של הקהילה.</p>
+                    <ul class="ticks">
+                        <li>טיפול רגשי בשפת הסימנים, בקליניקה או בזום</li>
+                        <li>אפשר לפנות בהודעת וואטסאפ או בטופס באתר, בלי שיחת טלפון</li>
+                    </ul>
+                    <a href="https://wa.me/972526240499?text=%D7%94%D7%99%D7%99%20%D7%98%D7%9C%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A2%D7%9C%20%D7%98%D7%99%D7%A4%D7%95%D7%9C%20%D7%91%D7%A9%D7%A4%D7%AA%20%D7%94%D7%A1%D7%99%D7%9E%D7%A0%D7%99%D7%9D" class="btn btn-wa" target="_blank" rel="noopener noreferrer"><svg class="wa-btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><use href="#wa-icon"/></svg><span>פנייה בוואטסאפ</span><span class="sr-only"> (נפתח בחלון חדש)</span></a>
                 </div>
             </div>
         </div>
@@ -1504,6 +1620,7 @@
                         </svg>
                     </div>
                     <h3 class="text-center">טיפול פרטני</h3>
+                    <p class="card-tag"><svg class="i-hand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 11V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2"/><path d="M14 10V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v2"/><path d="M10 10.5V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></svg>גם בשפת הסימנים</p>
                     <p class="text-center mb-4">טיפול רגשי פרטני למבוגרים המתמודדים עם משברי חיים, חרדות, דיכאון ואתגרים רגשיים.</p>
                     <button class="btn btn-secondary w-full service-toggle" data-target="therapy" aria-expanded="false" aria-controls="therapy-details">קרא.י עוד<span class="sr-only"> על טיפול פרטני</span></button>
                 </div>
@@ -1724,7 +1841,7 @@
                 <div class="flex-row">
                     <div class="w-1-2">
                         <h3>במהלך המפגשים נעסוק ב:</h3>
-                        <ul class="space-y-3">
+                        <ul class="space-y-3 ticks">
                             <li>כלים להתמודדות עם אתגרי היומיום</li>
                             <li>שיפור התקשורת עם הילד</li>
                             <li>יצירת רשת תמיכה הורית</li>
@@ -1736,14 +1853,14 @@
                     
                     <div class="w-1-2">
                         <div class="highlight-box">
-                            <h3 class="mb-2">פרטי הקבוצה:</h3>
+                            <h3 class="mb-2">פרטי הקבוצה</h3>
                             <p class="spots-badge">נותרו 3 מקומות</p>
-                            <ul class="space-y-2 mb-4">
-                                <li><strong>תאריך פתיחה:</strong> יום ראשון, 3.1.2027</li>
-                                <li><strong>מועד:</strong> ימי ראשון, 19:00-21:00</li>
-                                <li><strong>מיקום:</strong> חולון</li>
-                                <li><strong>משך:</strong> משתנה בהתאם לקבוצה</li>
-                            </ul>
+                            <dl class="facts">
+                                <div><dt>תאריך פתיחה</dt><dd>יום ראשון, 3.1.2027</dd></div>
+                                <div><dt>מועד</dt><dd>ימי ראשון, 19:00-21:00</dd></div>
+                                <div><dt>מיקום</dt><dd>חולון</dd></div>
+                                <div><dt>משך</dt><dd>משתנה בהתאם לקבוצה</dd></div>
+                            </dl>
                         </div>
                     </div>
                 </div>
